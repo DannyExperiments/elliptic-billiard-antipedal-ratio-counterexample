@@ -20,8 +20,8 @@ Generated deterministically from `PUBLIC_ALLOWLIST.txt`.
 | `LICENSE_STATUS.md` | 556 | `eecb2de3f7794bed8e3328736676892902dfb41bfa2034c1d0ee1c9d6c4abef4` |
 | `PROBLEM_AND_PROOF.md` | 2539 | `3851b460002033579c6fb7629689cdd12a88ec9640c4ad5814eb17da67c9a4de` |
 | `PROVENANCE.md` | 7270 | `198c743b622c29d449d7f0c0b04389e29284d23a74fe4b5e861348b21efc73c8` |
-| `PUBLIC_ALLOWLIST.txt` | 2350 | `9069ecc680f17a27cd0a749b07550056b4f2b7eb99ef732694532723d644daf0` |
-| `README.md` | 9469 | `ccf3e41938d1bc852094583ddb84a0721b1808612592fc3ac312e9aa6e4d873e` |
+| `PUBLIC_ALLOWLIST.txt` | 2378 | `7e2ef5f5a1b979261bed1231fb78ac3c1270ba4fa6379aea662a9bbaca3dadcf` |
+| `README.md` | 9522 | `3e216a5cd4c3e8486cdff23fe76a162728a00b4fe53d6858694118fa00acbfef` |
 | `REPRODUCIBILITY.md` | 3133 | `1878368e24250d5d03fd8ee89657218524a203de4f2aeea3da7a0cda7aea84f3` |
 | `SECURITY.md` | 1605 | `917925280184a4de99e9518fb4b696d9689d15ec87110e3172421d1405d92ae0` |
 | `STATUS.md` | 4006 | `8a5670f86135f19ccdc6fe74fcb08bc80e249d0afa829b93a8b0569c7f1cb981` |
@@ -76,7 +76,7 @@ Generated deterministically from `PUBLIC_ALLOWLIST.txt`.
 | `scripts/build_evidence_bundle.py` | 6736 | `9d6867dca8774bf16d34320ccbd28bd2b5858f09278c574128eae80859928218` |
 | `scripts/freeze_manifest.py` | 3410 | `aa1fc077a85917fff44dc22637b1aa22b8e77477f657b74423e7fa241737d9a5` |
 | `scripts/verify.sh` | 163 | `53318ac2a4cd475fd9befc8ca67b2d4f9d5b65da193d3040624e66665f4314e4` |
-| `scripts/verify_repository.py` | 21707 | `9adb568663dc431a3d041d50036762f366399cc060d4ddae3e83ffb2dd8be7f1` |
+| `scripts/verify_repository.py` | 21720 | `f3c08747a845f1a18b29c3ba9032e76c0c13ee01cb375c87ccc68ec5e02071b6` |
 | `verification/EXPECTED_K607_STDLIB.txt` | 504 | `8db0d193ef6820c9ae10dcd4ecb4004d3091522f67ee716ad4da3f7b17c9c64a` |
 | `verification/README.md` | 1232 | `1e1c100528f66ea276f120eadf518eea8bea11eb059aa1a87993535340751e60` |
 | `verification/REPLAY_ACTUAL.txt` | 504 | `8db0d193ef6820c9ae10dcd4ecb4004d3091522f67ee716ad4da3f7b17c9c64a` |
@@ -85,5 +85,6 @@ Generated deterministically from `PUBLIC_ALLOWLIST.txt`.
 | `verification/logs/README.md` | 172 | `a390d35be2edcb7d4216e08d3077dc64ca13966d0e6afec8c4d48e9a64c174db` |
 | `verification/src/README.md` | 147 | `bf34f809dac80d9af33f00fd35ae24db2913d153d79b89144401bc60242ecda1` |
 | `verification/verify_k607_stdlib.py` | 14422 | `23a83b0637a20609179fc9e6418fd860a34b11984b12754add8b3eed36c4ed3d` |
+| `visualization/explorer.html` | 52715 | `f559f307a16e9b86082a5c3f419e1b18d59496a5402a8bffc91672efe11891d3` |
 | `visualization/explorer.zip` | 3637 | `b93d61bd1a782bda8b1b84c929e9ae628cf2ff5450c3fa4556351cec09f8b0b5` |
 | `visualization/proof.gif` | 211287 | `be851eb4cd10cfe9bfa8db6e5a74f81a69c490827e33dbfa54735ca89284a01e` |

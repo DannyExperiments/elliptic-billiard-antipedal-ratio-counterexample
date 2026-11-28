@@ -23,6 +23,7 @@ from freeze_manifest import (
 
 
 ALLOWED_SUFFIXES = {
+    ".html",
     ".gif",
     "",
     ".bib",
