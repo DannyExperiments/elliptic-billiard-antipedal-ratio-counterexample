@@ -14,6 +14,14 @@ even orbit with finite supporting-line intersections, the two focal antipedal
 polygons are half-turn images, their signed areas agree, and their quotient is
 `1` wherever the common area is nonzero.
 
+## Explore the proof in 3D
+
+![Animated diagram. Center: billiard orbit. Upper and lower layers: the two focal polygons.](visualization/proof.gif)
+
+The center shows the paper’s primitive eight-period orbit. Each outer vertex is the intersection of two consecutive supporting lines perpendicular to the segments from a focus to the orbit vertices. The red outer vertices correspond under the planar half-turn. Heights separate the constructions. Both polygons have zero signed area in this example, so their quotient is undefined. Plotted coordinates approximate the algebraic witness checked by the exact verifier.
+
+[Download the interactive explorer](https://raw.githubusercontent.com/DannyExperiments/elliptic-billiard-antipedal-ratio-counterexample/main/visualization/explorer.zip). Unzip and open `explorer.html` in a browser to rotate the view and select a stage. It works offline. [Read the proof](PROBLEM_AND_PROOF.md) · [Paper (PDF)](paper/manuscript.pdf) · [Version DOI](https://doi.org/10.5281/zenodo.21907170)
+
 ## Original problem
 
 Row `k_607` of Dan Reznik, Ronaldo Garcia, and Jair Koiller,
