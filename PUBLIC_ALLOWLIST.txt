@@ -78,3 +78,5 @@ verification/data/README.md
 verification/logs/README.md
 verification/src/README.md
 verification/verify_k607_stdlib.py
+visualization/explorer.zip
+visualization/proof.gif

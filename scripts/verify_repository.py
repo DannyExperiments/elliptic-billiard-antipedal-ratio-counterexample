@@ -23,6 +23,7 @@ from freeze_manifest import (
 
 
 ALLOWED_SUFFIXES = {
+    ".gif",
     "",
     ".bib",
     ".cff",
@@ -41,6 +42,8 @@ ALLOWED_SUFFIXES = {
 }
 
 ALLOWED_BINARY_PATHS = {
+    "visualization/proof.gif",
+    "visualization/explorer.zip",
     "evidence/N8_SUPPORTING_LINE_CERTIFICATE.zip",
     "paper/manuscript.pdf",
     "release/EVIDENCE_BUNDLE.zip",
@@ -129,6 +132,7 @@ FROZEN_PUBLIC_CERTIFICATE_HASHES = {
 
 
 TEXT_SUFFIXES = {
+    ".html",
     ".bib",
     ".cff",
     ".json",
@@ -271,7 +275,7 @@ def check_inventory(paths: list[str]) -> list[str]:
         suffix = Path(rel).suffix.lower()
         if suffix not in ALLOWED_SUFFIXES:
             failures.append(f"prohibited public file type: {rel}")
-        if suffix in {".pdf", ".zip"} and rel not in ALLOWED_BINARY_PATHS:
+        if suffix in {".gif", ".pdf", ".zip"} and rel not in ALLOWED_BINARY_PATHS:
             failures.append(f"unapproved binary artifact: {rel}")
         parts = Path(rel).parts
         if any(part in {"__pycache__", ".lake", "node_modules"} for part in parts):
